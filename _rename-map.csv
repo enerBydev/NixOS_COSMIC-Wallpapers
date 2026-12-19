@@ -1,0 +1,165 @@
+id,archivo_nuevo,archivo_original,familia,tono,descripcion
+001,001-logo-nixos-anillo-orbital.jpg,01_anillo_orbital_oscuro.jpg,logo-nixos,oscuro,Logo de NixOS turquesa dentro de un fino anillo orbital con un punto naranja sobre fondo casi negro.
+002,002-logo-nixos-arcos-orbitales.jpg,02_arcos_orbitales_diagonales.jpg,logo-nixos,oscuro,Logo de NixOS hexagonal en turquesa y azul rodeado de arcos orbitales cian sobre azul marino.
+003,003-logo-nixos-campo-flujo.jpg,01_campos_de_flujo_perlin.jpg,logo-nixos,oscuro,Logo de NixOS en contorno neón cian sobre líneas de flujo onduladas cian y naranja en negro.
+004,004-logo-nixos-flujo-v2.jpg,01_campos_de_flujo_v2.jpg,logo-nixos,oscuro,Variante del campo de flujo con más trazos naranjas rodeando el logo de NixOS.
+005,005-logo-nixos-horizonte-naranja.jpeg,Gemini_Generated_Image_f45d271c313e72ff (2).jpeg,logo-nixos,oscuro,Logo de NixOS azul dentro de círculos concéntricos sobre un horizonte naranja curvado.
+006,006-logo-nixos-nebula-webb.png,01_COSMIC_NixOS_Webb_Nebula_4K.png,logo-nixos,oscuro,Logo de NixOS celeste sobre una nebulosa naranja y turquesa con estrellas brillantes.
+007,007-logo-nixos-neon-via-lactea.jpg,01_astrofotografia_via_lactea.jpg,logo-nixos,oscuro,Logo de NixOS en neón naranja y cian sobre cielo estrellado con la Vía Láctea y montañas en silueta.
+008,008-logo-nixos-obsidiana-oscura.png,01_cosmic_nixos_obsidian_dark_4K.png,logo-nixos,oscuro,Logo de NixOS azul sobre azul noche profundo con círculos concéntricos tenues y pequeñas estrellas.
+009,009-logo-nixos-orbitas-naranjas.jpeg,Gemini_Generated_Image_f45d271c313e72ff (1).jpeg,logo-nixos,oscuro,Logo de NixOS azul con órbitas naranjas y puntos de luz sobre azul noche.
+010,010-logo-obsidiana-hexagono.jpg,09_sigiloso_obsidiana_hexagono.jpg,logo-nixos,oscuro,Logo de NixOS en relieve de obsidiana oscura con un hexágono cian delineado al centro.
+011,011-orbitas-concentricas-azul.jpg,COSMIC_NixOS_01_Vectorial_Minimalista_01_3840x2160_4K.jpg,logo-nixos,oscuro,Logo de NixOS azul y celeste dentro de círculos concéntricos con arco naranja inferior.
+012,012-orbitas-concentricas-azul-oscuro.jpg,COSMIC_NixOS_01_Vectorial_Minimalista_03_3840x2160_4K.jpg,logo-nixos,oscuro,Logo de NixOS azul con círculos tenues desplazados a la izquierda sobre fondo oscuro.
+013,013-orbitas-concentricas-celeste.jpg,COSMIC_NixOS_01_Vectorial_Minimalista_09_3840x2160_4K.jpg,logo-nixos,oscuro,Logo de NixOS celeste y azul con círculos concéntricos y arco naranja en la base.
+014,014-orbitas-concentricas-cian.jpg,COSMIC_NixOS_01_Vectorial_Minimalista_05_3840x2160_4K.jpg,logo-nixos,oscuro,Logo de NixOS cian dentro de círculos concéntricos con arco naranja en la base.
+015,015-orbitas-concentricas-violeta.jpg,COSMIC_NixOS_01_Vectorial_Minimalista_07_3840x2160_4K.jpg,logo-nixos,oscuro,Logo de NixOS violeta y cian entre círculos concéntricos con arco naranja inferior.
+016,016-orbitas-elipticas-azul.jpg,COSMIC_NixOS_01_Vectorial_Minimalista_02_3840x2160_4K.jpg,logo-nixos,oscuro,Logo de NixOS inclinado entre anillos elípticos azules sobre azul noche.
+017,017-orbitas-elipticas-cian-naranja.jpg,COSMIC_NixOS_01_Vectorial_Minimalista_06_3840x2160_4K.jpg,logo-nixos,oscuro,Logo de NixOS cian y turquesa con anillos elípticos naranjas sobre azul oscuro.
+018,018-orbitas-elipticas-naranja.jpg,COSMIC_NixOS_01_Vectorial_Minimalista_08_3840x2160_4K.jpg,logo-nixos,oscuro,Logo de NixOS naranja y turquesa dentro de anillos elípticos sobre azul noche.
+019,019-orbitas-elipticas-turquesa.jpg,COSMIC_NixOS_01_Vectorial_Minimalista_04_3840x2160_4K.jpg,logo-nixos,oscuro,Logo de NixOS turquesa y verde dentro de una elipse orbital sobre azul profundo.
+020,020-orbitas-elipticas-violeta.jpg,COSMIC_NixOS_01_Vectorial_Minimalista_10_3840x2160_4K.jpg,logo-nixos,oscuro,Logo de NixOS azul y violeta inclinado dentro de una elipse orbital.
+021,021-asteroides-espacio-profundo.jpg,06_asteroides_espacio_profundo.jpg,espacio,oscuro,Rocas poligonales flotando en el espacio profundo con el logo de NixOS facetado y estrellas.
+022,022-eclipse-anular-nixos.jpg,04_eclipse_planetario_turquesa_ambar.jpg,espacio,oscuro,Disco negro con anillo de luz turquesa y ámbar y el logo de NixOS en el centro.
+023,023-eclipse-solar-nixos.png,10_COSMIC_NixOS_Solar_Eclipse_4K.png,espacio,oscuro,"Eclipse solar con corona azul y borde naranja, y el logo de NixOS sobre el disco negro."
+024,024-eclipse-universo-nixos.png,09_cosmic_nixos_universe_eclipse_4K.png,espacio,oscuro,Gran planeta oscuro anillado bajo un cielo estrellado con el logo de NixOS brillando encima.
+025,025-esfera-planetaria-anillo-cristal.jpg,10_esfera_planetaria_anillo_cristal.jpg,espacio,oscuro,Esfera negra con anillos de cristal turquesa y ámbar y el logo de NixOS facetado encima.
+026,026-logo-orbita-seth.png,06_COSMIC_NixOS_Seth_Universe_Orbit_4K.png,espacio,oscuro,Logo de NixOS con anillos orbitales frente a un planeta con horizonte iluminado y amanecer.
+027,027-nebulosa-espacio-profundo.jpg,07_nebulosa_espacio_profundo.jpg,espacio,oscuro,Nebulosa profunda turquesa y ámbar con estrellas y el logo de NixOS translúcido.
+028,028-bosque-alpino-lago-nixos.jpg,03_bosque_alpino_lago.jpg,paisaje-naturaleza,oscuro,Bosque de pinos low poly junto a un lago con montañas y el logo de NixOS cian y naranja arriba.
+029,029-canon-desierto-facetado.jpg,09_canon_desierto_facetado.jpg,paisaje-naturaleza,oscuro,Cañón desértico facetado con el logo de NixOS iluminado en cian y ámbar.
+030,030-canon-rocoso-nocturno.jpg,04_canon_rocoso_nocturno.jpg,paisaje-naturaleza,oscuro,Cañón rocoso low poly de noche con el logo de NixOS iluminado en cian y naranja.
+031,031-caverna-cristales-nixos.jpg,05_caverna_cristales.jpg,paisaje-naturaleza,oscuro,Caverna low poly llena de cristales luminosos con el logo de NixOS entre ellos.
+032,032-crestas-montanosas-niebla.jpg,09_dron_crestas_montanosas_niebla.jpg,paisaje-naturaleza,oscuro,Crestas nevadas entre niebla con el logo de NixOS en neón turquesa y naranja superpuesto.
+033,033-dunas-planeta-nixos.png,05_COSMIC_NixOS_Dunes_4K.png,paisaje-naturaleza,vivido,Dunas naranjas bajo un cielo degradado con un planeta anillado y el logo de NixOS.
+034,034-icebergs-artico.jpg,07_icebergs_artico.jpg,paisaje-naturaleza,oscuro,Icebergs low poly en aguas árticas con el logo de NixOS facetado brillando entre ellos.
+035,035-lago-montana-estrellado.jpg,03_lago_montana_estrellado.jpg,paisaje-naturaleza,oscuro,"Pintura digital de lago, pinos y montañas bajo un cielo estrellado con estrellas fugaces y el logo de NixOS."
+036,036-montanas-lago-low-poly-nixos.jpg,01_montanas_lago_reflejo.jpg,paisaje-naturaleza,oscuro,"Montañas low poly con lago y reflejo, y el logo de NixOS cian y naranja flotando encima."
+037,037-oceano-tormenta-facetado.jpg,10_oceano_tormenta_facetado.jpg,paisaje-naturaleza,oscuro,Océano en tormenta facetado con el logo de NixOS flotando entre olas angulares.
+038,038-picos-montana-aurora-nixos.png,02_COSMIC_NixOS_Still_Peaks_Dark_4K.png,paisaje-naturaleza,oscuro,Montañas facetadas con aurora verde y el logo de NixOS celeste sobre los picos.
+039,039-calle-nocturna-lluvia.jpg,05_calle_nocturna_lluvia_reflejo.jpg,ciudad-urbano,oscuro,Calle nocturna mojada con el logo de NixOS en neón sobre una caseta y reflejos en el asfalto.
+040,040-ciudad-ciberpunk-lluvia.jpg,06_ciudad_ciberpunk_lluvia.jpg,ciudad-urbano,oscuro,Ciudad ciberpunk bajo la lluvia con rascacielos y el logo de NixOS neón turquesa y naranja.
+041,041-metropolis-hora-azul.jpg,04_metropolis_hora_azul.jpg,ciudad-urbano,oscuro,Vista aérea de una metrópolis a la hora azul con avenidas iluminadas y el logo de NixOS neón superpuesto.
+042,042-anillos-vidrio-dicroico.jpg,05_anillos_vidrio_dicroico.jpg,3d-cristal,oscuro,Anillos de vidrio dicroico iridiscentes entrelazados con el logo de NixOS metálico.
+043,043-bloques-obsidiana-isometrico.jpg,08_isometrico_bloques_obsidiana.jpg,3d-cristal,oscuro,Bloques isométricos de obsidiana y placas de cristal alrededor del logo de NixOS translúcido.
+044,044-cintas-cromo-liquido.jpg,04_cintas_cromo_liquido.jpg,3d-cristal,oscuro,Cintas de cromo líquido enroscadas alrededor del logo de NixOS translúcido.
+045,045-escultura-logo-cristal.jpg,02_escultura_cristal_acrilico.jpg,3d-cristal,oscuro,Escultura 3D del logo de NixOS en barras de cristal acrílico cian y ámbar translúcido.
+046,046-esferas-mate-arcos-cristal.jpg,07_esferas_mate_arcos_cristal.jpg,3d-cristal,oscuro,Esferas mate negras y arcos de cristal rodeando el logo de NixOS translúcido.
+047,047-glass-circle-modo-claro.jpg,06_glassmorphism_modo_claro.jpg,3d-cristal,claro,Círculo de vidrio iridiscente con el logo de NixOS sobre olas blancas suaves.
+048,048-glassmorphism-cinta-degradada.jpg,COSMIC_NixOS_03_Renderizado_3D_Glassmorphism_02_3840x2160_4K.jpg,3d-cristal,oscuro,Cinta de vidrio fluyendo en degradado azul a naranja alrededor del logo de NixOS.
+049,049-glassmorphism-cuadros-ambar.jpg,COSMIC_NixOS_03_Renderizado_3D_Glassmorphism_03_3840x2160_4K.jpg,3d-cristal,oscuro,Rectángulos de vidrio con resplandor ámbar y azul enmarcando el logo de NixOS.
+050,050-glassmorphism-ondas-degradadas.jpg,COSMIC_NixOS_03_Renderizado_3D_Glassmorphism_04_3840x2160_4K.jpg,3d-cristal,oscuro,Líneas de vidrio onduladas con degradado azul a naranja y el logo de NixOS translúcido.
+051,051-glassmorphism-ondas-magenta.jpg,COSMIC_NixOS_03_Renderizado_3D_Glassmorphism_10_3840x2160_4K.jpg,3d-cristal,oscuro,"Ondas de vidrio magenta, naranja y azul cruzando el logo de NixOS."
+052,052-glassmorphism-ondas-purpura.jpg,COSMIC_NixOS_03_Renderizado_3D_Glassmorphism_08_3840x2160_4K.jpg,3d-cristal,oscuro,"Cintas de vidrio en degradado violeta, rosa y azul con el logo de NixOS."
+053,053-glassmorphism-ondas-turquesa.jpg,COSMIC_NixOS_03_Renderizado_3D_Glassmorphism_06_3840x2160_4K.jpg,3d-cristal,oscuro,Ondas de vidrio turquesa y naranja atravesando el logo de NixOS.
+054,054-glassmorphism-paneles-azul-violeta.jpg,COSMIC_NixOS_03_Renderizado_3D_Glassmorphism_01_3840x2160_4K.jpg,3d-cristal,oscuro,"Paneles de vidrio luminosos en azul, violeta y naranja con el logo de NixOS translúcido."
+055,055-glassmorphism-rectangulos-ambar.jpg,COSMIC_NixOS_03_Renderizado_3D_Glassmorphism_07_3840x2160_4K.jpg,3d-cristal,oscuro,Rectángulos de vidrio con resplandor ámbar y azul enmarcando el logo de NixOS.
+056,056-glassmorphism-rectangulos-purpura.jpg,COSMIC_NixOS_03_Renderizado_3D_Glassmorphism_09_3840x2160_4K.jpg,3d-cristal,oscuro,Planos de vidrio violeta y rosa con destellos azules alrededor del logo de NixOS.
+057,057-glassmorphism-rectangulos-rosa.jpg,COSMIC_NixOS_03_Renderizado_3D_Glassmorphism_05_3840x2160_4K.jpg,3d-cristal,oscuro,"Rectángulos de vidrio con brillo rosa, azul y naranja superpuestos al logo de NixOS."
+058,058-hexagono-vidrio-ondas-oscuras.jpg,01_panel_hexagonal_ondas_oscuras.jpg,3d-cristal,oscuro,Hexágono de vidrio con el logo de NixOS brillante sobre ondas de seda oscuras.
+059,059-logo-fragmentos-cristal.jpg,02_fragmentos_cristal_flotantes.jpg,3d-cristal,oscuro,Logo de NixOS metálico rodeado de fragmentos de cristal oscuro flotantes con brillo turquesa y naranja.
+060,060-logo-vidrio-esmerilado-oscuro.png,03_COSMIC_NixOS_Frosted_Glass_Dark_4K.png,3d-cristal,oscuro,Logo de NixOS 3D brillante sobre paneles hexagonales de vidrio esmerilado oscuro.
+061,061-paneles-flotantes-glass.jpg,03_paneles_flotantes_glassmorphism.jpg,3d-cristal,oscuro,Cuadrados de vidrio flotantes con el logo de NixOS en degradado naranja y cian.
+062,062-paneles-frosted-aurora.png,02_cosmic_nixos_frosted_aurora_4K.png,3d-cristal,vivido,Paneles de vidrio esmerilado superpuestos con el logo de NixOS sobre degradado azul y violeta.
+063,063-prisma-optico-pizarra.jpg,06_refraccion_optica_prisma_pizarra.jpg,3d-cristal,oscuro,Prisma de cristal sobre pizarra que proyecta un arcoíris con la forma del logo de NixOS.
+064,064-vidrio-acanalado-refraccion.jpg,09_vidrio_acanalado_refraccion.jpg,3d-cristal,oscuro,"Paneles de vidrio acanalado que refractan el logo de Nixos en azul, turquesa y naranja."
+065,065-vidrio-esmerilado-claro.png,07_COSMIC_NixOS_Frosted_Glass_Light_4K.png,3d-cristal,claro,Cintas de vidrio esmerilado claro con el logo de NixOS azul brillante.
+066,066-arte-generativo-contornos-04.jpg,COSMIC_NixOS_04_Arte_Generativo_Procedural_04_3840x2160_4K.jpg,abstracto-generativo,oscuro,Líneas de contorno fluidas turquesa y naranja alrededor del emblema central.
+067,067-arte-generativo-espirografo-03.jpg,COSMIC_NixOS_04_Arte_Generativo_Procedural_03_3840x2160_4K.jpg,abstracto-generativo,oscuro,Espirógrafo de pétalos dorados y azules irradiando del logo de NixOS.
+068,068-arte-generativo-espirografo-08.jpg,COSMIC_NixOS_04_Arte_Generativo_Procedural_08_3840x2160_4K.jpg,abstracto-generativo,oscuro,Roseta de espirógrafo azul y rosa de seis pétalos alrededor del logo de NixOS.
+069,069-arte-generativo-flujo-01.jpg,COSMIC_NixOS_04_Arte_Generativo_Procedural_01_3840x2160_4K.jpg,abstracto-generativo,oscuro,Campo de flujo morado y azul dibujando una forma lobulada alrededor del logo en un disco negro.
+070,070-arte-generativo-flujo-06.jpg,COSMIC_NixOS_04_Arte_Generativo_Procedural_06_3840x2160_4K.jpg,abstracto-generativo,oscuro,Campo de flujo lobulado en violeta y turquesa alrededor del logo en disco negro.
+071,071-arte-generativo-lissajous-05.jpg,COSMIC_NixOS_04_Arte_Generativo_Procedural_05_3840x2160_4K.jpg,abstracto-generativo,oscuro,Malla de curvas de Lissajous azul y roja envolviendo el logo de NixOS.
+072,072-arte-generativo-lissajous-10.jpg,COSMIC_NixOS_04_Arte_Generativo_Procedural_10_3840x2160_4K.jpg,abstracto-generativo,oscuro,Malla de Lissajous azul y roja envolviendo el logo de NixOS en un disco negro.
+073,073-arte-generativo-ondas-02.jpg,COSMIC_NixOS_04_Arte_Generativo_Procedural_02_3840x2160_4K.jpg,abstracto-generativo,oscuro,"Líneas de onda horizontales en degradado turquesa, violeta y naranja con el logo al centro."
+074,074-arte-generativo-ondas-07.jpg,COSMIC_NixOS_04_Arte_Generativo_Procedural_07_3840x2160_4K.jpg,abstracto-generativo,oscuro,"Líneas horizontales onduladas en violeta, turquesa y naranja con el logo al centro."
+075,075-arte-generativo-topografia-09.jpg,COSMIC_NixOS_04_Arte_Generativo_Procedural_09_3840x2160_4K.jpg,abstracto-generativo,oscuro,Líneas de contorno en remolino sobre fondo oscuro con el logo de NixOS al centro.
+076,076-atractor-particulas-nixos.jpg,04_atractor_extrano_particulas.jpg,abstracto-generativo,oscuro,Estelas de partículas de un atractor extraño en azul y naranja orbitando el logo de NixOS.
+077,077-atractor-particulas-v2.jpg,04_atractor_extrano_v2.jpg,abstracto-generativo,oscuro,Atractor extraño con estelas más brillantes en azul y naranja alrededor del logo de NixOS.
+078,078-cintas-orbitales-asimetricas.jpg,10_asimetrico_cintas_orbitales.jpg,abstracto-generativo,oscuro,Cintas asimétricas turquesa y naranja orbitando el logo de Nixos sobre azul marino.
+079,079-facetado-azul-amarillo-03.jpg,COSMIC_NixOS_05_Low_Poly_Geometria_Facetada_03_3840x2160_4K.jpg,abstracto-generativo,oscuro,Fondo low poly azul y amarillo con el logo de Nixos facetado al centro.
+080,080-facetado-azul-naranja-01.jpg,COSMIC_NixOS_05_Low_Poly_Geometria_Facetada_01_3840x2160_4K.jpg,abstracto-generativo,oscuro,Fondo facetado low poly azul a la izquierda y naranja a la derecha con el logo facetado.
+081,081-facetado-azul-naranja-02.jpg,COSMIC_NixOS_05_Low_Poly_Geometria_Facetada_02_3840x2160_4K.jpg,abstracto-generativo,oscuro,Variante facetada con foco azul más intenso y contraste naranja.
+082,082-facetado-azul-naranja-09.jpg,COSMIC_NixOS_05_Low_Poly_Geometria_Facetada_09_3840x2160_4K.jpg,abstracto-generativo,oscuro,Fondo low poly azul y naranja con el emblema facetado de NixOS.
+083,083-facetado-azul-naranja-10.jpg,COSMIC_NixOS_05_Low_Poly_Geometria_Facetada_10_3840x2160_4K.jpg,abstracto-generativo,oscuro,Variante facetada azul y naranja con el logo de NixOS en el centro.
+084,084-facetado-cian-ambar-05.jpg,COSMIC_NixOS_05_Low_Poly_Geometria_Facetada_05_3840x2160_4K.jpg,abstracto-generativo,oscuro,Cristales facetados cian y ámbar con el logo de Nixos al centro.
+085,085-facetado-cian-dorado-07.jpg,COSMIC_NixOS_05_Low_Poly_Geometria_Facetada_07_3840x2160_4K.jpg,abstracto-generativo,oscuro,Facetas cian y doradas con el emblema de NixOS facetado en el centro.
+086,086-facetado-menta-naranja-06.jpg,COSMIC_NixOS_05_Low_Poly_Geometria_Facetada_06_3840x2160_4K.jpg,abstracto-generativo,oscuro,Degradado facetado menta y naranja alrededor del logo de NixOS.
+087,087-facetado-turquesa-ambar-08.jpg,COSMIC_NixOS_05_Low_Poly_Geometria_Facetada_08_3840x2160_4K.jpg,abstracto-generativo,oscuro,Facetas turquesa y ámbar con el logo de NixOS al centro.
+088,088-facetado-turquesa-naranja-04.jpg,COSMIC_NixOS_05_Low_Poly_Geometria_Facetada_04_3840x2160_4K.jpg,abstracto-generativo,oscuro,Facetas turquesa y naranja con el emblema de NixOS en el centro.
+089,089-fractal-cristal-hexagonal.jpg,08_fractal_cristal_hexagonal.jpg,abstracto-generativo,oscuro,Fractal de cristales hexagonales tipo copo de nieve con el logo de NixOS al centro.
+090,090-fractal-cristal-v2.jpg,08_fractal_cristal_v2.jpg,abstracto-generativo,oscuro,Variante del fractal cristalino con ramas más densas y detalladas.
+091,091-interferencia-ondas.jpg,06_interferencia_ondas_armonicas.jpg,abstracto-generativo,oscuro,Patrón de interferencia de ondas armónicas en cian y naranja con el logo de NixOS al centro.
+092,092-interferencia-ondas-v2.jpg,06_interferencia_ondas_v2.jpg,abstracto-generativo,oscuro,Variante de interferencia de ondas con más trazos cálidos alrededor del logo.
+093,093-mosaico-radial-facetado.jpg,08_mosaico_radial_facetado.jpg,abstracto-generativo,oscuro,Mosaico radial de facetas turquesa y naranja con el logo de NixOS en el centro.
+094,094-ondas-matriz-puntos.jpg,09_ondas_matriz_de_puntos.jpg,abstracto-generativo,oscuro,Ondas de matriz de puntos cian y naranja con el logo de NixOS en neón arriba.
+095,095-ondas-matriz-puntos-v2.jpg,09_ondas_puntos_v2.jpg,abstracto-generativo,oscuro,Variante de las ondas de puntos con más densidad de trazos cian y ámbar.
+096,096-patron-logo-oscuro.png,07_cosmic_nixos_pattern_dark_4K.png,abstracto-generativo,oscuro,Patrón repetido del logo de NixOS en azul sobre fondo oscuro con el emblema central iluminado.
+097,097-plotter-parametrico.jpg,10_plotter_parametrico_claro.jpg,abstracto-generativo,claro,Trazos paramétricos finos sobre fondo claro con el logo de NixOS azul y verde.
+098,098-plotter-parametrico-v2.jpg,10_plotter_parametrico_claro_v2.jpg,abstracto-generativo,claro,Variante del dibujo paramétrico claro con más densidad de líneas alrededor del logo.
+099,099-reaccion-difusion-nixos.jpg,05_patron_reaccion_difusion.jpg,abstracto-generativo,oscuro,Patrón de reacción-difusión con líneas luminosas turquesa alrededor del logo de NixOS.
+100,100-reaccion-difusion-v2.jpg,05_reaccion_difusion_v2.jpg,abstracto-generativo,oscuro,Variante del patrón de reacción-difusión con mayor contraste turquesa en el centro.
+101,101-teselacion-voronoi-nixos.jpg,03_teselacion_voronoi.jpg,abstracto-generativo,oscuro,Teselación de Voronoi cian con el logo de NixOS integrado en la malla sobre fondo oscuro.
+102,102-teselacion-voronoi-v2.jpg,03_teselacion_voronoi_v2.jpg,abstracto-generativo,oscuro,Variante de la teselación Voronoi con celdas más marcadas alrededor del logo.
+103,103-topografia-contornos-nixos.jpg,02_mapa_topografico_contornos.jpg,abstracto-generativo,oscuro,Curvas de nivel topográficas cian y naranja alrededor del logo de NixOS en neón sobre negro.
+104,104-topografia-contornos-v2.jpg,02_mapa_topografico_v2.jpg,abstracto-generativo,oscuro,Curvas topográficas con más acentos naranjas alrededor del logo de NixOS en neón.
+105,105-centro-datos-servidores.jpg,08_centro_de_datos_servidores.jpg,tech-geometrico,oscuro,Pasillo de servidores con luces y el logo de NixOS neón al fondo.
+106,106-circuito-tiling-nixos.png,09_COSMIC_NixOS_Tiling_Circuit_4K.png,tech-geometrico,oscuro,Circuito en mosaico hexagonal con pistas cian y naranja convergiendo en el logo de NixOS.
+107,107-constelacion-teal-nixos.png,03_cosmic_nixos_teal_constellation_4K.png,tech-geometrico,oscuro,Red de constelación verde azulada con nodos y el logo de NixOS dentro de un hexágono.
+108,108-datacenter-isometrico.jpg,04_datacenter_isometrico_espacial.jpg,tech-geometrico,oscuro,Centro de datos isométrico flotando en el espacio con el logo de NixOS en el núcleo.
+109,109-grafito-reticulas-constelacion.jpg,07_grafito_reticulas_constelacion.jpg,tech-geometrico,oscuro,Reticulas y marcas de constelación en gris grafito con el logo de NixOS azul al centro.
+110,110-lineas-tecnicas-cian.jpg,03_lineas_tecnicas_cian.jpg,tech-geometrico,oscuro,Círculos técnicos concéntricos finos y logo de NixOS en contorno cian sobre negro.
+111,111-matriz-celular-hexagonal.jpg,07_matriz_celular_hexagonal.jpg,tech-geometrico,oscuro,Matriz de celdas hexagonales con pistas de circuito y el logo de NixOS en el centro.
+112,112-matriz-hexagonal-v2.jpg,07_matriz_hexagonal_v2.jpg,tech-geometrico,oscuro,Variante de la matriz hexagonal con más nodos naranjas conectados al logo.
+113,113-placa-circuitos-nixos.jpg,02_macro_placa_base_circuitos.jpg,tech-geometrico,oscuro,Macro de una placa base donde las pistas de circuito dibujan el logo de NixOS en naranja y cian.
+114,114-asteroides-espacio-pixel.jpg,05_espacio_asteroides_pixel.jpg,ilustracion-vectorial,oscuro,"Espacio en pixel art con asteroides, planeta y el logo de NixOS brillante entre nebulosas."
+115,115-bosque-espejo-amanecer.png,04_COSMIC_NixOS_Mirror_Grove_4K.png,ilustracion-vectorial,vivido,"Ilustración flat de un lago en calma al amanecer con montañas, pinos y el logo de NixOS reflejado."
+116,116-escritorio-retro-crt.jpg,02_escritorio_retro_crt.jpg,ilustracion-vectorial,oscuro,"Habitación retro en pixel art con monitor CRT, teclado antiguo y el logo de NixOS en pantalla y póster."
+117,117-explorador-espacial-acantilado.png,08_COSMIC_NixOS_Space_Explorer_4K.png,ilustracion-vectorial,vivido,Ilustración de un astronauta en un acantilado con cristales y nubes de colores bajo el logo de NixOS.
+118,118-flat-espacio-planeta-01.jpg,COSMIC_NixOS_07_Ilustracion_Vectorial_Flat_Design_01_3840x2160_4K.jpg,ilustracion-vectorial,oscuro,Ilustración flat de un planeta anillado bajo colinas oscuras con el logo de NixOS en un círculo estelar.
+119,119-flat-espacio-planeta-02.jpg,COSMIC_NixOS_07_Ilustracion_Vectorial_Flat_Design_02_3840x2160_4K.jpg,ilustracion-vectorial,oscuro,Planeta anillado a la derecha y logo en círculo a la izquierda sobre paisaje nocturno flat.
+120,120-flat-espacio-planeta-03.jpg,COSMIC_NixOS_07_Ilustracion_Vectorial_Flat_Design_03_3840x2160_4K.jpg,ilustracion-vectorial,oscuro,Planeta anillado a la izquierda y logo a la derecha sobre colinas azules flat.
+121,121-flat-espacio-planeta-04.jpg,COSMIC_NixOS_07_Ilustracion_Vectorial_Flat_Design_04_3840x2160_4K.jpg,ilustracion-vectorial,oscuro,Paisaje flat nocturno con planeta anillado verde y logo de NixOS en círculo.
+122,122-flat-espacio-planeta-05.jpg,COSMIC_NixOS_07_Ilustracion_Vectorial_Flat_Design_05_3840x2160_4K.jpg,ilustracion-vectorial,oscuro,Planeta anillado turquesa y logo en círculo sobre bandas de paisaje flat.
+123,123-flat-espacio-planeta-06.jpg,COSMIC_NixOS_07_Ilustracion_Vectorial_Flat_Design_06_3840x2160_4K.jpg,ilustracion-vectorial,oscuro,Escena flat espacial con planeta mint anillado y el logo de NixOS.
+124,124-flat-espacio-planeta-07.jpg,COSMIC_NixOS_07_Ilustracion_Vectorial_Flat_Design_07_3840x2160_4K.jpg,ilustracion-vectorial,oscuro,Planeta anillado turquesa con el logo de NixOS en círculo sobre montañas flat.
+125,125-flat-espacio-planeta-08.jpg,COSMIC_NixOS_07_Ilustracion_Vectorial_Flat_Design_08_3840x2160_4K.jpg,ilustracion-vectorial,oscuro,Planeta mint anillado a la derecha y logo a la izquierda sobre paisaje nocturno.
+126,126-flat-espacio-planeta-09.jpg,COSMIC_NixOS_07_Ilustracion_Vectorial_Flat_Design_09_3840x2160_4K.jpg,ilustracion-vectorial,oscuro,Planeta anillado azul y logo en órbita sobre bandas de terreno flat.
+127,127-flat-espacio-planeta-10.jpg,COSMIC_NixOS_07_Ilustracion_Vectorial_Flat_Design_10_3840x2160_4K.jpg,ilustracion-vectorial,oscuro,Escena flat con planeta celeste anillado y el logo de NixOS en un círculo estelar.
+128,128-flat-sistema-planetario.jpeg,Gemini_Generated_Image_f45d271c313e72ff.jpeg,ilustracion-vectorial,vivido,"Ilustración flat de un sistema planetario con planetas anillados, estrellas y el logo de NixOS en un círculo."
+129,129-isla-flotante-pixel.jpg,01_isla_flotante_micromundo.jpg,ilustracion-vectorial,oscuro,"Isla flotante en pixel art con casas, cascadas y el logo de NixOS neón cian sobre ella."
+130,130-mina-cristales-isometrica.jpg,07_mina_cristales_isometrica.jpg,ilustracion-vectorial,oscuro,Diorama isométrico hexagonal de una mina de cristales con el logo de NixOS al centro.
+131,131-planeta-miniatura-pixel.jpg,09_planeta_miniatura_orbital.jpg,ilustracion-vectorial,oscuro,"Planeta miniatura en pixel art con árboles, cristales y satélites orbitando bajo el logo de NixOS."
+132,132-ruinas-antiguas-luminosas.jpg,10_ruinas_antiguas_luminosas.jpg,ilustracion-vectorial,oscuro,Ruinas antiguas en pixel art con piedras luminosas y el logo de NixOS neón entre arcos.
+133,133-sala-servidores-retro.jpg,08_sala_servidores_retro.jpg,ilustracion-vectorial,oscuro,Sala de servidores retro en pixel art con monitores CRT y el logo de NixOS neón.
+134,134-dunas-sol-minimal.png,05_cosmic_nixos_solar_dunes_4K.png,minimalista-gradiente,vivido,Dunas minimalistas en degradado cálido bajo un sol tenue y el logo de NixOS flotando.
+135,135-duotono-diagonal.jpg,06_duotono_diagonal.jpg,minimalista-gradiente,oscuro,Composición duotono en diagonal oscura con el logo de NixOS turquesa y amarillo y finas líneas cian.
+136,136-hexagonos-webb-nixos.png,06_cosmic_nixos_webb_hex_4K.png,minimalista-gradiente,oscuro,Panales hexagonales en degradado azul y dorado con estrellas y el logo de NixOS.
+137,137-logo-cinta-gradiente.jpeg,Gemini_Generated_Image_f45d271c313e72ff (3).jpeg,minimalista-gradiente,vivido,"Logo de NixOS gris claro sobre una cinta de degradado turquesa, violeta y naranja."
+138,138-logo-minimal-claro.jpg,05_minimalista_modo_claro.jpg,minimalista-gradiente,claro,Fondo claro casi blanco con ondas sutiles y el logo de NixOS en verde azulado y azul marino.
+139,139-mesh-gradient-azul-ambar-03.jpg,COSMIC_NixOS_06_Mesh_Gradients_Desenfoque_Organico_03_3840x2160_4K.jpg,minimalista-gradiente,vivido,Degradado difuminado azul con zona ámbar y el logo de NixOS.
+140,140-mesh-gradient-azul-gris-06.jpg,COSMIC_NixOS_06_Mesh_Gradients_Desenfoque_Organico_06_3840x2160_4K.jpg,minimalista-gradiente,oscuro,Malla de gradiente azul y gris apagada con el logo de NixOS.
+141,141-mesh-gradient-azul-purpura-naranja-07.jpg,COSMIC_NixOS_06_Mesh_Gradients_Desenfoque_Organico_07_3840x2160_4K.jpg,minimalista-gradiente,vivido,"Degradado difuminado azul, púrpura y naranja con el logo de NixOS."
+142,142-mesh-gradient-azul-violeta-08.jpg,COSMIC_NixOS_06_Mesh_Gradients_Desenfoque_Organico_08_3840x2160_4K.jpg,minimalista-gradiente,oscuro,Malla de gradiente azul y violeta con el logo de NixOS.
+143,143-mesh-gradient-azul-violeta-coral-02.jpg,COSMIC_NixOS_06_Mesh_Gradients_Desenfoque_Organico_02_3840x2160_4K.jpg,minimalista-gradiente,vivido,Malla de degradado azul violeta con destello coral y el logo de NixOS.
+144,144-mesh-gradient-azul-violeta-magenta-01.jpg,COSMIC_NixOS_06_Mesh_Gradients_Desenfoque_Organico_01_3840x2160_4K.jpg,minimalista-gradiente,vivido,"Degradado orgánico difuminado azul, violeta y magenta con el logo de NixOS."
+145,145-mesh-gradient-cian-coral-04.jpg,COSMIC_NixOS_06_Mesh_Gradients_Desenfoque_Organico_04_3840x2160_4K.jpg,minimalista-gradiente,vivido,Malla de gradiente cian y coral suave con el logo de NixOS.
+146,146-mesh-gradient-magenta-violeta-10.jpg,COSMIC_NixOS_06_Mesh_Gradients_Desenfoque_Organico_10_3840x2160_4K.jpg,minimalista-gradiente,vivido,"Degradado orgánico magenta, violeta y azul con el logo de NixOS."
+147,147-mesh-gradient-purpura-naranja-09.jpg,COSMIC_NixOS_06_Mesh_Gradients_Desenfoque_Organico_09_3840x2160_4K.jpg,minimalista-gradiente,vivido,Degradado orgánico púrpura con zona naranja y el logo de NixOS.
+148,148-mesh-gradient-violeta-magenta-05.jpg,COSMIC_NixOS_06_Mesh_Gradients_Desenfoque_Organico_05_3840x2160_4K.jpg,minimalista-gradiente,vivido,Degradado orgánico violeta y magenta con el logo de NixOS.
+149,149-nordic-light-nixos.png,08_cosmic_nixos_nordic_light_4K.png,minimalista-gradiente,claro,Fondo claro minimalista con círculos concéntricos tenues y el logo de NixOS azul.
+150,150-ondas-cosmicas-media-luna.jpg,08_ondas_cosmicas_media_luna.jpg,minimalista-gradiente,oscuro,Ondas planas verde azulado bajo una media luna naranja con el logo de NixOS flotando.
+151,151-picos-silueta-azul.png,04_cosmic_nixos_still_peaks_4K.png,minimalista-gradiente,oscuro,Montañas en silueta azul escalonada con reflejo en el agua y el logo de NixOS con halo.
+152,152-prism-waves-nixos.png,10_cosmic_nixos_prism_waves_4K.png,minimalista-gradiente,vivido,Degradado violeta y azul con finas líneas onduladas y el logo de NixOS en menta.
+153,153-light-painting-bosque.jpg,03_light_painting_bosque_neblina.jpg,fotografia-edicion,oscuro,Logo de NixOS dibujado con luz neón cian y naranja en un bosque neblinoso fotográfico.
+154,154-nebula-montanas-ambar.jpg,COSMIC_NixOS_02_Fotografia_Edicion_05_3840x2160_4K.jpg,fotografia-edicion,oscuro,Nebulosa púrpura y ámbar con picos montañosos y el logo de NixOS blanco menta.
+155,155-nebula-montanas-azul-dorada.jpg,COSMIC_NixOS_02_Fotografia_Edicion_07_3840x2160_4K.jpg,fotografia-edicion,oscuro,Nebulosa azul y dorada sobre sierra irregular con el logo de NixOS cian y crema.
+156,156-nebula-montanas-cobre.jpg,COSMIC_NixOS_02_Fotografia_Edicion_06_3840x2160_4K.jpg,fotografia-edicion,oscuro,Nebulosa cobriza con una gran montaña central y el logo de NixOS blanco.
+157,157-nebula-montanas-dorada.jpg,COSMIC_NixOS_02_Fotografia_Edicion_03_3840x2160_4K.jpg,fotografia-edicion,oscuro,Nebulosa dorada intensa sobre cordillera oscura con el logo de NixOS blanco.
+158,158-nebula-montanas-magenta.jpg,COSMIC_NixOS_02_Fotografia_Edicion_10_3840x2160_4K.jpg,fotografia-edicion,oscuro,Nebulosa magenta y ocre sobre montañas negras con el logo de NixOS blanco.
+159,159-nebula-montanas-rosa-turquesa.jpg,COSMIC_NixOS_02_Fotografia_Edicion_09_3840x2160_4K.jpg,fotografia-edicion,oscuro,Nebulosa rosa y turquesa con crestas montañosas y el logo de NixOS blanco cian.
+160,160-nebula-montanas-turquesa.jpg,COSMIC_NixOS_02_Fotografia_Edicion_04_3840x2160_4K.jpg,fotografia-edicion,oscuro,Nebulosa turquesa y ocre con montañas negras y el logo de NixOS en cian y ámbar.
+161,161-nebula-montanas-violeta.jpg,COSMIC_NixOS_02_Fotografia_Edicion_02_3840x2160_4K.jpg,fotografia-edicion,oscuro,Nebulosa violeta y azul sobre montañas en silueta con el logo de NixOS cian y naranja.
+162,162-nebula-montanas-violeta-azul.jpg,COSMIC_NixOS_02_Fotografia_Edicion_08_3840x2160_4K.jpg,fotografia-edicion,oscuro,Nebulosa violeta y azul profundo con montañas y el logo de NixOS blanco y cian.
+163,163-taller-optico-observatorio.jpg,10_taller_optico_observatorio.jpg,fotografia-edicion,oscuro,Taller óptico fotográfico con instrumentos antiguos y el logo de NixOS en neón cian y naranja.
+164,164-via-lactea-montanas-silueta.jpg,COSMIC_NixOS_02_Fotografia_Edicion_01_3840x2160_4K.jpg,fotografia-edicion,oscuro,"Cielo estrellado con nebulosa y montañas en silueta, con el logo de NixOS blanco azulado."
